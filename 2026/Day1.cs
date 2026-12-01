@@ -4,7 +4,7 @@
     {
         public int Part1()
         {
-            List<string> input = File.ReadAllLines(@"C:\Dev\AdventOfCode\2026\input\day1.txt").ToList();
+            List<string> input = File.ReadAllLines("day1.txt").ToList();
 
             var orderedItems = input.GroupBy(x => x)
                 .Select(g => new { Value = g.Key, Count = g.Count() })
@@ -20,7 +20,7 @@
 
         public int Part2()
         {
-            List<string> input = File.ReadAllLines(@"C:\Dev\AdventOfCode\2026\input\day1.txt").ToList();
+            List<string> input = File.ReadAllLines("day1.txt").ToList();
             var orderedItems = input.GroupBy(x => x)
                 .Select(g => new { Value = g.Key, Count = g.Count() })
                 .OrderByDescending(x => x.Count)

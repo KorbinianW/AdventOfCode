@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "AoC2026": {
+      "commandName": "Project",
+      "workingDirectory": "C:\\Dev\\AdventOfCode\\2026\\input"
+    }
+  }
+}
